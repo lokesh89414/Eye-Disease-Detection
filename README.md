@@ -72,4 +72,10 @@ python -m http.server
 ## Access Application
 
 http://localhost:8000
-2M9QK2
+
+## Off Campus Verification
+
+- **Off Campus Code:** 2M9QK2
+- **Repository Owner:** Lokesh M
+- **Project:** Eye Disease Detection System Using CNN
+
